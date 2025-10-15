@@ -1,0 +1,20 @@
+{
+	"name": "@acme/core-sdk",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"files": [
+		"dist",
+		"src/generated"
+	],
+	"scripts": {
+		"generate": "openapi --input ../api-spec/openapi.1.0.0.yaml --output ./src/generated",
+		"build": "tsc -b"
+	},
+	"devDependencies": {
+		"openapi-typescript-codegen": "^0.29.0",
+		"typescript": "~5.9.3"
+	}
+}
